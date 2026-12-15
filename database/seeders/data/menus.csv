@@ -1,0 +1,52 @@
+menu_id,menu_name,price,discount_id
+M001,Chilli Cheese Garlic Bread,169,D001
+M002,Bageecha Pizza,249,D006
+M003,Mushroom Mozzarella Melt,199,D004
+M004,Chicken Pepperoni Pizza,329,D004
+M005,Margherita Pizza,189,D008
+M006,Jamaican Chicken Melt,219,D001
+M007,Makhani Paneer Pizza,299,D004
+M008,Fried Chicken Classic Tender,219,D001
+M009,Salted Fries,99,D004
+M010,Angara Boneless Grilled Chicken Breast,299,D004
+M011,Grilled Chicken Peri Peri Tender,249,D001
+M012,Tripple Cheese Pizza,299,D004
+M013,Bone in Jamaican Grilled Chicken,329,D003
+M014,Bellpepper Onion Pizza,229,D004
+M015,Just Pepperoni Pizza,299,D005
+M016,Fried Chicken Strips,199,D004
+M017,Salted Crisper Fries,119,D004
+M018,Herbed Potato,129,D004
+M019,All About Chicken Pizza,349,D005
+M020,Grilled Tangdis,259,D003
+M021,Peri Peri Crisper Fries,139,D004
+M022,Bone in Smoky Bbq Grilled Chicken,329,D001
+M023,Murgh Amritsari Garlic Bread,199,D004
+M024,Bone in Jamaican Grilled Chicken Quarter + Angara Rice,379,D004
+M025,Cheesy Garlic Bread,149,D004
+M026,Angara Paneer Melt,199,D004
+M027,Pepperoni Garlic Bread,179,D001
+M028,Bone in Angara Grilled Chicken,329,D004
+M029,Animal Fries,229,D001
+M030,Grilled Chicken Jamaican Tender,249,D004
+M031,Masala Paneer Pide,199,D003
+M032,Murgh Amritsari Seekh Pide,229,D001
+M033,Bone in Peri Peri Grilled Chicken,329,D001
+M034,Fried Chicken Peri Peri Tender,239,D001
+M035,Peri Peri Paneer Melt,199,D004
+M036,Grilled Chicken Smoky BBQ Tangdi,279,D001
+M037,Mushroom Pizza,249,D005
+M038,Fried Chicken Ghostbuster Tender,249,D001
+M039,Masala Potato Pide,169,D004
+M040,Indian Masala Cripser Fries,149,D004
+M041,Bone in Kabuli Grilled Chicken,339,D004
+M042,Peri Peri Grilled Chicken Pizza,339,D005
+M043,Grilled Chicken Jamaican Boneless Breast,299,D001
+M044,Grilled Chicken Tangdi,269,D004
+M045,Fried Chicken Tenders,229,D004
+M046,Murgh Amritsari Seekh Pizza,349,D005
+M047,Murgh Amritsari Seekh Melt,229,D004
+M048,Peri Peri Chicken Melt,219,D004
+M049,Grilled Chicken Peri Peri Boneless Breast,299,D001
+M050,Indian Masala Fries,129,D004
+M051,Bacon Pepperoni Melt,249,D004

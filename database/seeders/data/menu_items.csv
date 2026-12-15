@@ -1,0 +1,103 @@
+restaurant_id,name,price
+1,Chilli Cheese Garlic Bread,30000
+1,Bageecha Pizza,55000
+1,Jamaican Chicken Melt,39000
+1,Makhani Paneer Pizza,59000
+1,Herbed Potato,25000
+1,All About Chicken Pizza,57000
+1,Grilled Tangdis,50000
+1,Murgh Amritsari Garlic Bread,32000
+1,Cheesy Garlic Bread,29000
+1,Murgh Amritsari Seekh Pide,38000
+1,Mushroom Pizza,59000
+1,Indian Masala Cripser Fries,29000
+1,Peri Peri Grilled Chicken Pizza,59000
+1,Indian Masala Fries,26000
+2,Chilli Cheese Garlic Bread,30000
+2,Bageecha Pizza,55000
+2,Mushroom Mozzarella Melt,39000
+2,Margherita Pizza,58000
+2,Jamaican Chicken Melt,39000
+2,Makhani Paneer Pizza,59000
+2,Tripple Cheese Pizza,59000
+2,Bellpepper Onion Pizza,56000
+2,All About Chicken Pizza,57000
+2,Cheesy Garlic Bread,29000
+2,Pepperoni Garlic Bread,30000
+2,Masala Paneer Pide,39000
+2,Mushroom Pizza,59000
+2,Masala Potato Pide,36000
+2,Indian Masala Cripser Fries,29000
+2,Peri Peri Grilled Chicken Pizza,59000
+2,Grilled Chicken Tangdi,50000
+2,Fried Chicken Tenders,46000
+2,Murgh Amritsari Seekh Pizza,58000
+2,Bacon Pepperoni Melt,42000
+3,Bageecha Pizza,55000
+3,Chicken Pepperoni Pizza,59000
+3,Margherita Pizza,58000
+3,Tripple Cheese Pizza,59000
+3,Fried Chicken Strips,42000
+3,Salted Crisper Fries,26000
+3,Herbed Potato,25000
+3,All About Chicken Pizza,57000
+4,Chilli Cheese Garlic Bread,30000
+4,Bageecha Pizza,55000
+4,Margherita Pizza,58000
+4,Jamaican Chicken Melt,39000
+4,Makhani Paneer Pizza,59000
+4,Salted Fries,25000
+4,Herbed Potato,25000
+4,Grilled Tangdis,50000
+4,Murgh Amritsari Garlic Bread,32000
+4,Cheesy Garlic Bread,29000
+4,Angara Paneer Melt,42000
+4,Pepperoni Garlic Bread,30000
+4,Murgh Amritsari Seekh Pide,38000
+5,Fried Chicken Classic Tender,43000
+5,Salted Fries,25000
+5,Grilled Chicken Peri Peri Tender,46000
+5,Bone in Jamaican Grilled Chicken,66000
+5,Bone in Smoky Bbq Grilled Chicken,62000
+5,Animal Fries,28000
+5,Grilled Chicken Jamaican Tender,43000
+5,Bone in Peri Peri Grilled Chicken,63000
+5,Fried Chicken Peri Peri Tender,43000
+5,Grilled Chicken Smoky BBQ Tangdi,52000
+5,Fried Chicken Ghostbuster Tender,46000
+5,Bone in Kabuli Grilled Chicken,63000
+6,Salted Fries,25000
+6,Angara Boneless Grilled Chicken Breast,62000
+7,Bone in Jamaican Grilled Chicken,66000
+7,Animal Fries,28000
+7,Bone in Peri Peri Grilled Chicken,63000
+8,Chilli Cheese Garlic Bread,30000
+8,Bageecha Pizza,55000
+8,Mushroom Mozzarella Melt,39000
+8,Jamaican Chicken Melt,39000
+8,Makhani Paneer Pizza,59000
+8,Just Pepperoni Pizza,57000
+8,All About Chicken Pizza,57000
+8,Murgh Amritsari Garlic Bread,32000
+8,Masala Paneer Pide,39000
+8,Murgh Amritsari Seekh Pide,38000
+8,Peri Peri Paneer Melt,39000
+8,Mushroom Pizza,59000
+8,Masala Potato Pide,36000
+8,Murgh Amritsari Seekh Pizza,58000
+8,Murgh Amritsari Seekh Melt,40000
+8,Peri Peri Chicken Melt,42000
+9,Fried Chicken Classic Tender,43000
+9,Grilled Chicken Peri Peri Tender,46000
+9,Peri Peri Crisper Fries,29000
+9,Bone in Smoky Bbq Grilled Chicken,62000
+9,Bone in Angara Grilled Chicken,64000
+9,Animal Fries,28000
+9,Fried Chicken Peri Peri Tender,43000
+9,Fried Chicken Ghostbuster Tender,46000
+9,Grilled Chicken Peri Peri Boneless Breast,60000
+10,Bone in Jamaican Grilled Chicken,66000
+10,Bone in Jamaican Grilled Chicken Quarter + Angara Rice,77000
+10,Animal Fries,28000
+10,Fried Chicken Peri Peri Tender,43000
+10,Grilled Chicken Jamaican Boneless Breast,61000
