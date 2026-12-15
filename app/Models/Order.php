@@ -17,7 +17,8 @@ class Order extends Model
     }
 
     public function restaurant()
-    {phpTo(Restaurant::class, 'restaurant_id', 'restaurant_id');
+    {
+        return $this->belongsTo(Restaurant::class, 'restaurant_id', 'restaurant_id');
     }
 
     public function discount()
